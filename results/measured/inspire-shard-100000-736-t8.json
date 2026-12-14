@@ -1,0 +1,56 @@
+{
+  "build_db_s": 0.162362685,
+  "cell_bytes": 1024,
+  "client_session_keygen_s": 0.140610074,
+  "crs_bytes": 1017542,
+  "hint_bytes": 0,
+  "impl": "raven-inspire 2cc8f31, InspireParams::d2048, InspiRING packing, unswitched response",
+  "loadavg_end": "39.62 42.12 42.64 42/1401 1044111",
+  "loadavg_start": "40.11 42.26 42.68 23/1362 1043997",
+  "n_records": 100000,
+  "n_shards": 49,
+  "packing_key_bytes": 46252,
+  "params": {
+    "log2_q": 60,
+    "p": 65537,
+    "ring_dim": 2048,
+    "sigma": 6.4
+  },
+  "peak_rss_bytes": 1187635200,
+  "privacy_set": 2048,
+  "queries": [
+    {
+      "client_decode_s": 0.000216616,
+      "client_query_s": 0.002063022,
+      "correct": true,
+      "index": 12345,
+      "response_down_bytes": 19278,
+      "server_respond_s": 0.474488545
+    },
+    {
+      "client_decode_s": 0.000245288,
+      "client_query_s": 0.002150351,
+      "correct": true,
+      "index": 32338,
+      "response_down_bytes": 19278,
+      "server_respond_s": 0.499973617
+    },
+    {
+      "client_decode_s": 0.000224578,
+      "client_query_s": 0.0061012,
+      "correct": true,
+      "index": 52331,
+      "response_down_bytes": 19278,
+      "server_respond_s": 0.617383356
+    }
+  ],
+  "query_up_bytes_by_handle": 15483,
+  "query_up_bytes_first": 61735,
+  "record_bytes": 736,
+  "scheme": "inspire-shard",
+  "server_packing_precompute": false,
+  "server_precompute_s": 1.13e-7,
+  "server_setup_s": 1.171144438,
+  "threads": 8,
+  "wall_s": 3.090483398
+}

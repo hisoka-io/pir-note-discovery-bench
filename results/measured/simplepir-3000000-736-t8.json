@@ -1,0 +1,52 @@
+{
+  "build_db_s": 5.447277469,
+  "client_a_matrix_bytes": 180707328,
+  "hint_bytes": 182435840,
+  "impl": "raven-isimplepir 65d1475",
+  "loadavg_end": "14.87 23.82 24.78 4/1484 524036",
+  "loadavg_start": "23.23 31.60 26.83 10/1564 481129",
+  "n_records": 3000000,
+  "params": {
+    "L": 44540,
+    "M": 44118,
+    "bits_per_element": 9,
+    "log2_q": 32,
+    "n": 1024,
+    "p": 589,
+    "rec_elems": 655,
+    "recs_per_col": 68
+  },
+  "peak_rss_bytes": 8406867968,
+  "privacy_set": 3000000,
+  "queries": [
+    {
+      "client_decode_s": 0.000303133,
+      "client_query_s": 0.070296999,
+      "correct": true,
+      "index": 12345,
+      "server_respond_s": 0.163359053
+    },
+    {
+      "client_decode_s": 0.000214759,
+      "client_query_s": 0.061864534,
+      "correct": true,
+      "index": 1932338,
+      "server_respond_s": 0.162700775
+    },
+    {
+      "client_decode_s": 0.000427743,
+      "client_query_s": 0.066767518,
+      "correct": true,
+      "index": 852331,
+      "server_respond_s": 0.156956738
+    }
+  ],
+  "query_up_bytes": 176472,
+  "record_bytes": 736,
+  "response_down_bytes": 178160,
+  "scheme": "simplepir",
+  "server_db_words": 1965015720,
+  "server_setup_s": 221.600310875,
+  "threads": 8,
+  "wall_s": 228.44410892
+}

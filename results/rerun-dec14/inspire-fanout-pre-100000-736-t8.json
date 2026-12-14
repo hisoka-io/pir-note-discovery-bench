@@ -1,0 +1,72 @@
+{
+  "build_db_s": 0.114606608,
+  "cell_bytes": 1024,
+  "client_session_keygen_s": 0.083299455,
+  "crs_bytes": 1017542,
+  "hint_bytes": 0,
+  "impl": "raven-inspire 2cc8f31, InspireParams::d2048, InspiRING packing; unswitched response timed, 36-bit mod-switched response sized and decoded",
+  "loadavg_end": "4.38 6.64 5.80 2/1397 1601286",
+  "loadavg_start": "4.40 6.76 5.83 4/1388 1601101",
+  "n_records": 100000,
+  "n_shards": 49,
+  "packing_key_bytes": 46252,
+  "params": {
+    "log2_q": 60,
+    "p": 65537,
+    "ring_dim": 2048,
+    "sigma": 6.4
+  },
+  "peak_rss_bytes": 1560154112,
+  "privacy_set": 100000,
+  "queries": [
+    {
+      "client_decode_s": 0.00013954,
+      "client_decode_switched36_s": 0.00019309,
+      "client_query_s": 0.001486382,
+      "correct": true,
+      "correct_switched36": true,
+      "index": 12345,
+      "response_down_bytes": 944622,
+      "response_down_bytes_switched36": 568302,
+      "server_respond_core_s": 2.4150557300000006,
+      "server_respond_s": 2.41716448,
+      "server_switch36_s": 0.002024678
+    },
+    {
+      "client_decode_s": 0.000158866,
+      "client_decode_switched36_s": 0.000198533,
+      "client_query_s": 0.001477483,
+      "correct": true,
+      "correct_switched36": true,
+      "index": 32338,
+      "response_down_bytes": 944622,
+      "response_down_bytes_switched36": 568302,
+      "server_respond_core_s": 2.421242634,
+      "server_respond_s": 2.423401642,
+      "server_switch36_s": 0.002019419
+    },
+    {
+      "client_decode_s": 0.000138985,
+      "client_decode_switched36_s": 0.000195354,
+      "client_query_s": 0.001441157,
+      "correct": true,
+      "correct_switched36": true,
+      "index": 52331,
+      "response_down_bytes": 944622,
+      "response_down_bytes_switched36": 568302,
+      "server_respond_core_s": 2.3512830570000003,
+      "server_respond_s": 2.353445727,
+      "server_switch36_s": 0.001990669
+    }
+  ],
+  "query_up_bytes_by_handle": 15483,
+  "query_up_bytes_first": 61735,
+  "record_bytes": 736,
+  "scheme": "inspire-fanout-pre",
+  "server_packing_precompute": true,
+  "server_precompute_s": 5.792220287,
+  "server_setup_s": 0.784823248,
+  "switch_target_modulus": 68718428161,
+  "threads": 8,
+  "wall_s": 13.988844911
+}

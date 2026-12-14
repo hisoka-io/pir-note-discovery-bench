@@ -1,0 +1,72 @@
+{
+  "build_db_s": 0.12124321,
+  "cell_bytes": 1024,
+  "client_session_keygen_s": 0.241892813,
+  "crs_bytes": 1017542,
+  "hint_bytes": 0,
+  "impl": "raven-inspire 2cc8f31, InspireParams::d2048, InspiRING packing; unswitched response timed, 36-bit mod-switched response sized and decoded",
+  "loadavg_end": "22.59 10.21 21.52 25/1661 119244",
+  "loadavg_start": "13.71 7.58 21.01 9/1550 111999",
+  "n_records": 100000,
+  "n_shards": 49,
+  "packing_key_bytes": 46252,
+  "params": {
+    "log2_q": 60,
+    "p": 65537,
+    "ring_dim": 2048,
+    "sigma": 6.4
+  },
+  "peak_rss_bytes": 1563824128,
+  "privacy_set": 2048,
+  "queries": [
+    {
+      "client_decode_s": 0.000192036,
+      "client_decode_switched36_s": 0.000306525,
+      "client_query_s": 0.001857421,
+      "correct": true,
+      "correct_switched36": true,
+      "index": 12345,
+      "response_down_bytes": 19278,
+      "response_down_bytes_switched36": 11598,
+      "server_respond_core_s": 0.157806457,
+      "server_respond_s": 0.157881502,
+      "server_switch36_s": 7.0862e-05
+    },
+    {
+      "client_decode_s": 0.000211991,
+      "client_decode_switched36_s": 0.000263223,
+      "client_query_s": 0.001855131,
+      "correct": true,
+      "correct_switched36": true,
+      "index": 32338,
+      "response_down_bytes": 19278,
+      "response_down_bytes_switched36": 11598,
+      "server_respond_core_s": 0.198047213,
+      "server_respond_s": 0.19812622,
+      "server_switch36_s": 7.8338e-05
+    },
+    {
+      "client_decode_s": 0.000212416,
+      "client_decode_switched36_s": 0.000281344,
+      "client_query_s": 0.006861531,
+      "correct": true,
+      "correct_switched36": true,
+      "index": 52331,
+      "response_down_bytes": 19278,
+      "response_down_bytes_switched36": 11598,
+      "server_respond_core_s": 0.187008501,
+      "server_respond_s": 0.187071838,
+      "server_switch36_s": 6.3823e-05
+    }
+  ],
+  "query_up_bytes_by_handle": 15491,
+  "query_up_bytes_first": 61735,
+  "record_bytes": 736,
+  "scheme": "inspire-shard-pre",
+  "server_packing_precompute": true,
+  "server_precompute_s": 23.557051039,
+  "server_setup_s": 1.888446625,
+  "switch_target_modulus": 68718428161,
+  "threads": 8,
+  "wall_s": 26.376028038
+}

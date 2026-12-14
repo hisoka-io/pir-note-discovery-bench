@@ -1,0 +1,20 @@
+pir-note-discovery-bench
+Licensed MIT OR Apache-2.0 (see LICENSE). The code in src/ and scripts/ was written for this repository.
+
+The harness links two libraries as Cargo git dependencies pinned by commit. Neither is vendored or copied here;
+cargo fetches them at build time under their own licences.
+
+raven-isimplepir (https://github.com/hisoka-io/iSimplePIR, commit 65d1475f368aa495c797390d768e91eb35f36110)
+  MIT License, Copyright (c) 2026 hisoka-io.
+  A Rust port of the SimplePIR Go reference by Alexandra Henzinger, Matthew M. Hong, Henry Corrigan-Gibbs,
+  Sarah Meiklejohn and Vinod Vaikuntanathan (https://github.com/ahenzinger/simplepir, MIT; USENIX Security 2023,
+  ePrint 2022/949), with incremental updates after ePrint 2026/030.
+
+raven-inspire (https://github.com/hisoka-io/inspire-rs, commit 2cc8f314e3645cf7072d5f6bf9746a4ce599f981)
+  Apache-2.0. A fork of inspire-rs by igor53627 (originally github.com/igor53627/inspire-rs, MIT OR Apache-2.0),
+  implementing InsPIRe by Rasoul Akhavan Mahdavi, Sarvar Patel, Joon Young Seo and Kevin Yeo (ePrint 2025/1352).
+
+The client-secret rule tested in src/simplepir_arm.rs (secrets drawn from fresh OS entropy, never from a stream
+keyed by the public matrix seed) follows the hazard documented by Nethermind in
+https://github.com/NethermindEth/oob-private-transfers (core/simplepir/AUDIT.md, Apache-2.0). No code was copied
+from that repository.

@@ -1,0 +1,21 @@
+{
+  "inspire": {
+    "cell_bytes": 1024,
+    "n_shards": 4883,
+    "server_columns_u64_bytes": 40961572864
+  },
+  "n_records": 10000000,
+  "record_bytes": 736,
+  "simplepir": {
+    "L": 86112,
+    "M": 85471,
+    "bits_per_element": 8,
+    "client_a_matrix_bytes": 350089216,
+    "hint_bytes": 352714752,
+    "p": 495,
+    "query_up_bytes": 341884,
+    "rec_elems": 736,
+    "response_down_bytes": 344448,
+    "server_db_u32_bytes": 29440315008
+  }
+}
